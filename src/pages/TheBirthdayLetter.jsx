@@ -50,7 +50,7 @@ function TheBirthdayLetter() {
                 </button>
                 <button className="img-button" onClick={() => openPopup("/img/sad-letter.png")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
-                    <span className="btn-text">sad</span>
+                    <span className="btn-text">cute</span>
                 </button>
             </div>
 
