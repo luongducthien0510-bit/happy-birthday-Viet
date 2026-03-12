@@ -17,14 +17,15 @@ function TheBirthdayLetter() {
         <div className="app">
             <div className="paper">
                 <div className="letter">
-                    <p>Chúc mừng sinh nhật Dũng!</p>
+                    <p>Chúc mừng sinh nhật Việt!</p>
                     <p>
-                       Chúc tuổi mới Dũng luôn khỏe mạnh, tràn đầy sức sống, bớt khô, ngày càng vâm hơn và luôn đạt được những thành tựu, điều tuyệt vời mà bản thân mong muốn. Cũng như mong mẹ Dũng thành công vượt qua bệnh như trước đó để Dũng và gia đình yên tâm sống ngày càng hạnh phúc trong ngôi nhà mới 🥰🥰🥰.
+                       Chúc mừng sinh nhật Việt nha mừng ngày mày thêm tuổi mới trưởng thành hơn ( già đi) 🎂 🎆. Chúc mừng mày đã độ đại học và Nam tiến thành công. Mong mày luôn mạnh khỏe, vui vẻ, sống thích nghi được trong đấy  tốt nhé và sẽ đạt được nhiều thành công trong ngành nghề mày chọn (dù ngành ý khó vl) 🥰 🥰🥰.
                     </p>
                     <p>
-                      Một lần nữa chúc Dũng luôn vui vẻ và ngày càng hạnh phúc!
+                      Một lần nữa chúc Việt luôn vững tin tiến về phía trước và thành công trong tương lai không xa!
+                      Mong một dịp nào đấy chúng ta có thể gặp lại nhau!
                     </p>
-                    <p style={{ textAlign: "right" }}>Người gửi</p>
+                    <p style={{ textAlign: "right" }}>Nhớ mày</p>
                     <p style={{ textAlign: "right" }}>Lương Đức Thiện</p>
                 </div>
             </div>
@@ -37,9 +38,9 @@ function TheBirthdayLetter() {
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">thanks</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("/img/sorry-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("/img/sad-letter.png")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
-                    <span className="btn-text">sorry</span>
+                    <span className="btn-text">sad</span>
                 </button>
             </div>
 
@@ -48,7 +49,7 @@ function TheBirthdayLetter() {
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">happy</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("/img/sad-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("/img/cute-letter.png")}>
                     <img src="/img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">cute</span>
                 </button>
