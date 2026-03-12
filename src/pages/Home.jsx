@@ -12,7 +12,7 @@ function Home() {
         <div className="text">
           <Typewriter
             options={{
-              strings: ["HAPPY BIRTHDAY Dũng Trung🎂"],
+              strings: ["HAPPY BIRTHDAY Việt (Hắc hoàng đế)🎂"],
               autoStart: true,
               loop: true,
               delay: 100,
