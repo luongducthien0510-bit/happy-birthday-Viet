@@ -11,7 +11,7 @@ function Letter() {
             <div className="title">
                 <Typewriter
                     options={{
-                        strings: ["Letter for Dũng Trung💌"],
+                        strings: ["Letter for Việt 💌"],
                         autoStart: true,
                         loop: true,
                         delay: 100,
